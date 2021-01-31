@@ -2,4 +2,4 @@ I am a sidebar!
 
 * [[Installation]]
   * [[Installation#contribute]]
-*[link to repository](https://github.com/HenrR88/git_essential/)
+* [link to repository](https://github.com/HenrR88/git_essential/)
