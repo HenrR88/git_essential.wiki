@@ -9,3 +9,5 @@ Here's how to get started. For alternative methods go: link
 For contribution see contributing guide. 
 
 #Alternative methods.
+
+Install using [git clone](https://git-scm.com/docs/git-clone)
